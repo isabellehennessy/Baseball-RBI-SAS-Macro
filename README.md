@@ -43,14 +43,14 @@ He started ahead of his season average pace, slowed down in May, and caught back
 
 ## Files
 
-- `player_rbi.sas`: the full SAS program
+- `SAS_player_rbi.sas`: the full SAS program
 - `Term Project - Isabelle Hennessy.pdf`: the report, with all tables, graphs, and explanations
 - `rbi_by_month.png`, `rbi_by_opponent.png`, `cumulative_rbi.png`: the example graphs
 
 ## How to run it
 
 1. Download a season's play-by-play zip file from [Retrosheet](https://www.retrosheet.org), such as `2024eve.zip`.
-2. In `player_rbi.sas`, change the `%let path` line to the folder with the zip file.
+2. In `SAS_player_rbi.sas`, change the `%let path` line to the folder with the zip file.
 3. Run the whole file, then call `%player_rbi` with a year and player name.
 
 ## Data source
